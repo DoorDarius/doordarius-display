@@ -36,6 +36,16 @@ the family twice.
 - **Windows:** select the files, right-click and choose Install for all users.
 - **Linux:** copy the files to `~/.local/share/fonts` and run `fc-cache -f`.
 
+## Use in documents and PDFs
+
+Use the static files from `fonts/ttf` in Word, Pages and Keynote: desktop office apps
+handle static fonts more reliably than variable ones.
+
+The fonts allow embedding, so a PDF exported from any app carries the font and looks
+the same on computers that do not have it installed. A Word file carries the font only
+when "Embed fonts in the file" is on in Word's save options; without it, the reader's
+computer replaces the font with another one.
+
 ## Use on a website
 
 ```css
