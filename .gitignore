@@ -1,0 +1,7 @@
+# downloaded Roboto source
+scripts/.cache/
+# release zip, attached to GitHub releases
+dist/
+.venv/
+__pycache__/
+.DS_Store
